@@ -1,0 +1,27 @@
+{
+  "template_id": "regulatory_compliance",
+  "template_name": "法规/合规条款",
+  "source": "regulation_sample.txt",
+  "nodes": [
+    {
+      "name": "法规名称",
+      "value": "数据安全管理条例",
+      "evidence": "《数据安全管理条例》"
+    },
+    {
+      "name": "条款编号",
+      "value": "第十二条",
+      "evidence": "第十二条 网络运营者应当建立数据分类分级保护制度"
+    },
+    {
+      "name": "禁止行为",
+      "value": "不得非法收集、使用、加工、传输他人数据",
+      "evidence": "任何组织和个人不得非法收集、使用、加工、传输他人数据"
+    },
+    {
+      "name": "处罚措施",
+      "value": "十万元以上一百万元以下罚款",
+      "evidence": "可以处十万元以上一百万元以下罚款"
+    }
+  ]
+}

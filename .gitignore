@@ -1,0 +1,16 @@
+.venv/
+.agents/
+.codex/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.streamlit/secrets.toml
+exports/
+tmp/
+data/
+logs/
+tools/cloudflared.exe
+HANDOFF*.md

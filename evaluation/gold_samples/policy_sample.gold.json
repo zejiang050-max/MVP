@@ -1,0 +1,27 @@
+{
+  "template_id": "company_policy",
+  "template_name": "公司制度/规定",
+  "source": "policy_sample.txt",
+  "nodes": [
+    {
+      "name": "制度名称",
+      "value": "费用报销管理规定",
+      "evidence": "制度名称：费用报销管理规定"
+    },
+    {
+      "name": "适用对象",
+      "value": "公司全体员工",
+      "evidence": "适用对象：公司全体员工"
+    },
+    {
+      "name": "生效日期",
+      "value": "2026/01/01",
+      "evidence": "生效日期：2026/01/01"
+    },
+    {
+      "name": "责任部门",
+      "value": "财务部",
+      "evidence": "责任部门：财务部"
+    }
+  ]
+}

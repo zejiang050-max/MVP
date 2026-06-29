@@ -1,0 +1,27 @@
+{
+  "template_id": "contract_key_info",
+  "template_name": "合同关键信息",
+  "source": "contract_sample.txt",
+  "nodes": [
+    {
+      "name": "甲方",
+      "value": "北京示例科技有限公司",
+      "evidence": "甲方：北京示例科技有限公司"
+    },
+    {
+      "name": "乙方",
+      "value": "上海样例软件有限公司",
+      "evidence": "乙方：上海样例软件有限公司"
+    },
+    {
+      "name": "合同金额",
+      "value": "人民币100万元",
+      "evidence": "合同金额：人民币100万元"
+    },
+    {
+      "name": "签署日期",
+      "value": "2026年6月1日",
+      "evidence": "签署日期：2026年6月1日"
+    }
+  ]
+}
